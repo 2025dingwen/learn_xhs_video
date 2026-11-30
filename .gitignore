@@ -1,0 +1,31 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Browser profiles (contain login sessions)
+chrome_debug_profile/
+chrome_ig_profile/
+chrome_yt_profile/
+
+# Account cookies — never publish
+cookies/*
+!cookies/.gitkeep
+
+# Downloaded media and local snapshots
+downloads/
+backup/
+
+# Stray local artifacts
+2.31.0
+2.31.0/
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/
