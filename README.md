@@ -79,8 +79,7 @@ HTTP     GET / POST              浏览器和网站「说话」的方式
 - 不要批量爬取、不要商用、不要绕过平台限制做大规模采集
 - 视频版权归原作者所有
 
-## 下一步可以学什么
+## 制作人员
 
-- [Python 官方教程（中文）](https://docs.python.org/zh-cn/3/tutorial/)
-- `requests` 文档：练手抓公开 API（如天气、汇率）
-- `yt-dlp` 源码：看「一个网站一个 extractor」是怎么组织的
+- 托尼[tony](https://x.com/Tonycmkb)
+
